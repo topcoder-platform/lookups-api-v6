@@ -2,6 +2,7 @@ packages:
   - .
 
 overrides:
+  cross-spawn@^7: 7.1.0
   effect@^3: 3.22.1
   '@humanfs/node': 0.16.8
   baseline-browser-mapping: 2.11.0
