@@ -15,5 +15,8 @@
   "branch": "develop",
   "images": {
     "lookups-api-v6": "lookups-api-v6"
+  },
+  "imageUsers": {
+    "lookups-api-v6": "app"
   }
 }
