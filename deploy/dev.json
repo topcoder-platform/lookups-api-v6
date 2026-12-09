@@ -15,5 +15,13 @@
   "branch": "develop",
   "images": {
     "lookups-api-v6": "lookups-api-v6"
+  },
+  "imageUsers": {
+    "lookups-api-v6": "app"
+  },
+  "devJwtParameters": {
+    "lookups-api-v6": [
+      "/config/common/global-appvar/JWT_ISSUER_POLICIES"
+    ]
   }
 }
