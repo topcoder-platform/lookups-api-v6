@@ -1,5 +1,11 @@
 # lookups-api-v6 — Data flow and classification
 
+## Personally identifiable information (PII)
+
+**Authenticated requests.** When a caller supplies a bearer token, the middleware processes its identity claims. The permissions guard uses the authenticated caller’s roles or scopes. Treat human caller identifiers and linked authorization records as PII in request diagnostics. [auth.middleware.ts](../src/auth/auth.middleware.ts) · [permissions.guard.ts](../src/auth/guards/permissions.guard.ts)
+
+**Catalog boundary.** Country names, device models and educational institutions are reference values. The catalog schema stores no member-to-country, member-to-device or member-to-school relationship. Keep authenticated request context separate from public catalog exports. [schema.prisma](../prisma/schema.prisma)
+
 ## Data in motion
 
 Apply pagination and deletion filters for lookup reads. Privileged maintenance operations validate the catalog-specific DTO before persisting changes. Ordinary reads omit deleted records. Administrative queries can request soft-deleted entries, so compare like-for-like views when diagnosing a missing lookup.
