@@ -1,4 +1,4 @@
-# Topcoder Lookup API v5 (NestJS Migration)
+# Topcoder Lookup API v6
 
 This project is the revised Topcoder Lookup API, migrated from its original Express/DynamoDB/Elasticsearch stack to a modern, simplified, and more maintainable architecture using NestJS, TypeScript, Prisma, and PostgreSQL.
 
@@ -236,3 +236,7 @@ a database. To reproduce the build locally, run:
 ```bash
 docker buildx build --no-cache=true --load -t lookups-api-v6:ci .
 ```
+
+## Production technical and security runbook
+
+[Service overview and runbook contents](docs/runbook-01-service-overview.md)
